@@ -1,14 +1,16 @@
 # Artesian Labs
  
-**We build and secure blockchain networks, smart contracts, and the decentralized rails powering next-gen finance in Africa and beyond.**
+**We build and secure blockchain networks, smart contracts, and the decentralized rails powering next-gen finance, and we pen test web and mobile applications to keep them safe, in Africa and beyond.**
  
 ---
  
 ##  Who We Are
  
-Artesian Labs is an engineering team focused on blockchain infrastructure and security. We design, deploy, and protect the systems that digital finance runs on, from individual nodes all the way to production-grade networks.
+Artesian Labs is an engineering and offensive security team focused on blockchain infrastructure, penetration testing, and application security. We design, deploy, and protect the systems that digital finance runs on, from individual nodes all the way to production-grade networks.
  
-We believe the next generation of financial services will run on decentralized infrastructure, and we want that infrastructure to be **secure, scalable, and built to last.**
+Beyond blockchain, we run controlled, authorized penetration tests on web and mobile applications, and we build our own security tools to find vulnerabilities before attackers do. We think like attackers so our clients don't have to learn the hard way.
+ 
+We believe the next generation of financial services will run on decentralized infrastructure and modern applications, and we want them to be **secure, scalable, and built to last.**
  
 ##  What We Do
  
@@ -55,7 +57,7 @@ We believe the next generation of financial services will run on decentralized i
  
 Building something that needs secure blockchain infrastructure, or want your web or mobile application tested by people who think like attackers? We'd love to hear from you.
  
- **Email:** [artesianlab@gmail.com](mailto:artesianlab@gmail.com)
+ **Email:** [artesianlab@gmail.com](mailto:talktoimm@gmail.com)
  
  
 <p align="center"><i>Building the rails. Securing the future.</i></p>
