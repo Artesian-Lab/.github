@@ -1,2 +1,2 @@
 # .github
-We build and secure blockchain networks, smart contracts, and the decentralized rails powering next-gen finance in Africa and beyond.
+We build secure enterprise blockchain and web applications as alternatives to existing platforms, with a focus on protecting systems and users from evolving, AI-enabled threats.
